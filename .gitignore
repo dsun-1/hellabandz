@@ -1,0 +1,16 @@
+/.env*
+/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.hypothesis/
+/artifacts/
+/output/
+/runs/
+/tmp/
+/data/*
+!/data/fixtures/
+/apps/web/node_modules/
+/apps/web/.next/
+*.tsbuildinfo
+.DS_Store

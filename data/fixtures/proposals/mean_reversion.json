@@ -1,0 +1,7 @@
+{
+  "family": "regime_reversion",
+  "universe": ["AAPL", "MSFT", "NVDA", "QQQ", "SPY"],
+  "param_grid": {"regime_lookback": [200, 300], "min_reversion": [0.015, 0.025], "lookback": [60, 100], "sell_z": [1.0, 1.5], "rebuy_z": [-0.5, 0.0]},
+  "rationale": "Stay invested in the whole basket and trade only the range-bound stretches: when the trailing mean-reversion speed of the equal-weight index is above what a random walk produces, sell once the index is stretched above its rolling mean and buy back when it returns. Reading the regime from the index rather than from single names keeps idiosyncratic noise out of the signal.",
+  "evidence": ["index variance ratio below 1 at 20-40 bar horizons", "trailing reversion speed above the random-walk level for a large share of training bars"]
+}

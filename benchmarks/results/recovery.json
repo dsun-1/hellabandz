@@ -1,0 +1,325 @@
+{
+ "environment": {
+  "python": "3.12.15",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "machine": "AMD64",
+  "captured_at": "2026-10-10T20:50:05+00:00",
+  "git_revision": "45e51e701ea64d7fc3bdf2898a179c34278bcf6e",
+  "source_sha256": "29f61f2c8c1b4c1510ee8653bea8c67c30b400817f5deaf2e333540cb9738890",
+  "host_ncpu": 20,
+  "host_cpu": "13th Gen Intel(R) Core(TM) i9-13900H",
+  "host_mem_gb": 15.628116607666016,
+  "docker_vm_ncpu": 20,
+  "docker_vm_mem_gb": 7.57,
+  "docker_server": "29.1.2"
+ },
+ "runs": [
+  {
+   "events": 1000,
+   "requested_events": 1000,
+   "mode": "full",
+   "checkpoint_seq": 0,
+   "replayed_events": 1000,
+   "in_process": {
+    "load_s": {
+     "median": 0.008924000001570676,
+     "min": 0.008907100000214996,
+     "max": 0.011298100000203704
+    },
+    "replay_s": {
+     "median": 0.013216000001193606,
+     "min": 0.012389099998472375,
+     "max": 0.013289200000144774
+    },
+    "total_s": {
+     "median": 0.02219640000112122,
+     "min": 0.02131330000156595,
+     "max": 0.02451440000004368
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 1.9762235999987752,
+     "min": 1.9470495999994455,
+     "max": 2.0527159000012034
+    },
+    "worker_reported_recovery_s": {
+     "median": 0.02468636100002186,
+     "min": 0.02174587699937547,
+     "max": 0.030570615000215184
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 1000,
+   "requested_events": 1000,
+   "mode": "checkpoint",
+   "checkpoint_seq": 0,
+   "replayed_events": 1000,
+   "in_process": {
+    "load_s": {
+     "median": 0.010669299999790383,
+     "min": 0.008600099999966915,
+     "max": 0.012995499999306048
+    },
+    "replay_s": {
+     "median": 0.014004299999214709,
+     "min": 0.012836600000809995,
+     "max": 0.018940699999802746
+    },
+    "total_s": {
+     "median": 0.024673799998709,
+     "min": 0.02143699999942328,
+     "max": 0.0319363999988127
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 1.8319109000003664,
+     "min": 1.3891153000004124,
+     "max": 1.8378443000001425
+    },
+    "worker_reported_recovery_s": {
+     "median": 0.02060202400025446,
+     "min": 0.020032155999615497,
+     "max": 0.02143699999942328
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 10000,
+   "requested_events": 10000,
+   "mode": "full",
+   "checkpoint_seq": 0,
+   "replayed_events": 10000,
+   "in_process": {
+    "load_s": {
+     "median": 0.07620659999884083,
+     "min": 0.0709858999998687,
+     "max": 0.1132409000001644
+    },
+    "replay_s": {
+     "median": 0.10924069999964559,
+     "min": 0.1059568999990006,
+     "max": 0.11362290000033681
+    },
+    "total_s": {
+     "median": 0.18982989999858546,
+     "min": 0.1802267999992182,
+     "max": 0.21919789999992645
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 1.9335181000005832,
+     "min": 1.8755263999992167,
+     "max": 2.0249977000003128
+    },
+    "worker_reported_recovery_s": {
+     "median": 0.18511486500028695,
+     "min": 0.1838568260000102,
+     "max": 0.1856283329998405
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 10000,
+   "requested_events": 10000,
+   "mode": "checkpoint",
+   "checkpoint_seq": 10000,
+   "replayed_events": 0,
+   "in_process": {
+    "load_s": {
+     "median": 0.013426600000457256,
+     "min": 0.012777500000083819,
+     "max": 0.014979800000219257
+    },
+    "replay_s": {
+     "median": 0.0006379999995260732,
+     "min": 0.000622300000031828,
+     "max": 0.0006979000008868752
+    },
+    "total_s": {
+     "median": 0.014049100000192993,
+     "min": 0.013415699999313802,
+     "max": 0.01567800000157149
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 1.632399299998724,
+     "min": 1.6242985000008048,
+     "max": 1.698062100000243
+    },
+    "worker_reported_recovery_s": {
+     "median": 0.013268624000374984,
+     "min": 0.012739515000248502,
+     "max": 0.018369381000411522
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 100000,
+   "requested_events": 100000,
+   "mode": "full",
+   "checkpoint_seq": 0,
+   "replayed_events": 100000,
+   "in_process": {
+    "load_s": {
+     "median": 0.9259782999997697,
+     "min": 0.8738969999994879,
+     "max": 0.9965470999995887
+    },
+    "replay_s": {
+     "median": 1.0919467000003351,
+     "min": 1.0405511000008119,
+     "max": 1.1374011999996583
+    },
+    "total_s": {
+     "median": 2.0179251999998087,
+     "min": 1.9144483000000037,
+     "max": 2.133948499998951
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 3.5612046999995073,
+     "min": 3.5315905999996176,
+     "max": 3.600857100000212
+    },
+    "worker_reported_recovery_s": {
+     "median": 1.846433118999812,
+     "min": 1.8447543740003312,
+     "max": 1.9242011579999598
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 100000,
+   "requested_events": 100000,
+   "mode": "checkpoint",
+   "checkpoint_seq": 100000,
+   "replayed_events": 0,
+   "in_process": {
+    "load_s": {
+     "median": 0.38250220000008994,
+     "min": 0.27638440000009723,
+     "max": 0.41930060000049707
+    },
+    "replay_s": {
+     "median": 0.0007203000004665228,
+     "min": 0.0006783999997423962,
+     "max": 0.0007523000003857305
+    },
+    "total_s": {
+     "median": 0.38318079999953625,
+     "min": 0.27713690000018687,
+     "max": 0.4200211000006675
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 2.036680300001535,
+     "min": 2.0039105000014388,
+     "max": 2.32714870000018
+    },
+    "worker_reported_recovery_s": {
+     "median": 0.27449830600016867,
+     "min": 0.25761627500014583,
+     "max": 0.3171329560000231
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 105000,
+   "requested_events": 105000,
+   "mode": "full",
+   "checkpoint_seq": 0,
+   "replayed_events": 105000,
+   "in_process": {
+    "load_s": {
+     "median": 0.9282250000014756,
+     "min": 0.8118888000008155,
+     "max": 0.9696194999996806
+    },
+    "replay_s": {
+     "median": 0.9970333000001119,
+     "min": 0.9788699000000634,
+     "max": 1.1393350999987888
+    },
+    "total_s": {
+     "median": 1.9512240999993082,
+     "min": 1.9070951000012428,
+     "max": 1.9666529999994964
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 3.841042500000185,
+     "min": 3.70778479999899,
+     "max": 4.080329200000051
+    },
+    "worker_reported_recovery_s": {
+     "median": 2.03132902499965,
+     "min": 1.9629786620007508,
+     "max": 2.308133657000326
+    }
+   },
+   "verify_match": true
+  },
+  {
+   "events": 105000,
+   "requested_events": 105000,
+   "mode": "checkpoint",
+   "checkpoint_seq": 100000,
+   "replayed_events": 5000,
+   "in_process": {
+    "load_s": {
+     "median": 0.3837722999996913,
+     "min": 0.36631210000086867,
+     "max": 0.41256980000071053
+    },
+    "replay_s": {
+     "median": 0.048792400000820635,
+     "min": 0.04489409999951022,
+     "max": 0.05312229999981355
+    },
+    "total_s": {
+     "median": 0.43689479999920877,
+     "min": 0.4112064000000828,
+     "max": 0.4613624000012351
+    }
+   },
+   "container_restart": {
+    "container_start_to_ready_s": {
+     "median": 2.0085854999997537,
+     "min": 1.9998568000009982,
+     "max": 2.2574980999997933
+    },
+    "worker_reported_recovery_s": {
+     "median": 0.3443675259995871,
+     "min": 0.32927392599958694,
+     "max": 0.36811884799953987
+    }
+   },
+   "verify_match": true
+  }
+ ],
+ "source_events": 198234,
+ "checkpoint_interval": 10000,
+ "reps": 3,
+ "requested_sizes": [
+  1000,
+  10000,
+  100000,
+  105000
+ ],
+ "unavailable_sizes": [],
+ "dataset": "binance_btcusdt_131k_bars"
+}

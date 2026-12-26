@@ -1,0 +1,63 @@
+/* Coordinated paper trading */
+.coord-strip { display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; }
+.coord-strip .badge { display:inline-flex; align-items:center; gap:5px; }
+.coord-sentence { font-size:16px; line-height:1.5; margin:4px 0 14px; color:var(--text); }
+.coord-decision .row { flex-wrap:wrap; gap:6px; }
+.coord-depth { display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:10px; }
+.coord-depth .card { padding:10px; font-size:12px; }
+.coord-depth td { padding:2px 6px; font-family:var(--mono); }
+
+.coord-overview { margin: 20px 0 26px; }
+.coord-overview-performance { display:grid; grid-template-columns:minmax(270px,.8fr) minmax(0,1.5fr); gap:36px; padding:26px 30px; margin-bottom:18px; background:linear-gradient(120deg,rgba(40,212,155,.06),transparent 60%),var(--panel); }
+.coord-overview-balance { display:flex; flex-direction:column; align-items:flex-start; }
+.coord-overview-balance h2 { margin:8px 0 12px; font-size:22px; }
+.coord-overview-balance>strong { font-size:44px; line-height:1.1; letter-spacing:-1.4px; font-variant-numeric:tabular-nums; }
+.coord-overview-return { display:block; margin-top:12px; font-size:19px; font-variant-numeric:tabular-nums; }
+.coord-overview-return small { display:block; margin-top:4px; font-size:12px; color:var(--muted); }
+.coord-overview-balance p { margin:14px 0 9px; color:var(--muted); font-size:13px; }
+.coord-overview-curve { min-width:0; align-self:center; }
+.coord-overview-curve-heading { display:flex; justify-content:space-between; gap:12px; margin-bottom:16px; font-size:12px; }
+.coord-overview-curve svg { display:block; width:100%; height:190px; }
+.coord-overview-curve .axis { fill:var(--muted); font-size:11px; font-family:var(--mono); }
+.coord-overview-curve .grid { stroke:var(--line); stroke-width:1; stroke-dasharray:2 5; }
+.coord-sleeve-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+.coord-sleeve-card { display:flex; flex-direction:column; min-width:0; padding:22px; }
+.coord-sleeve-card { position:relative; overflow:hidden; background:linear-gradient(155deg,rgba(255,255,255,.025),transparent 52%),var(--panel); transition:border-color .18s ease,transform .18s ease,box-shadow .18s ease; }
+.coord-sleeve-card:hover { border-color:rgba(40,212,155,.38); transform:translateY(-3px); box-shadow:0 14px 36px rgba(0,0,0,.22); }
+.coord-sleeve-top { display:flex; align-items:center; gap:9px; min-height:33px; }
+.coord-sleeve-top .eyebrow { font-size:10px; line-height:1.5; }
+.coord-family-icon { display:grid; place-items:center; flex:0 0 38px; height:38px; border:1px solid currentColor; border-radius:12px; }
+.coord-family-icon.rose { color:#ff648b; background:rgba(255,77,125,.1); }
+.coord-family-icon.blue { color:#7298ff; background:rgba(91,141,255,.1); }
+.coord-family-icon.green { color:#28d49b; background:rgba(40,212,155,.1); }
+.coord-paper-badge { margin-left:auto; padding:4px 8px; border:1px solid rgba(155,123,255,.3); border-radius:999px; color:#a88bff; background:rgba(155,123,255,.08); font-size:9px; font-weight:800; letter-spacing:.08em; }
+.coord-sleeve-card h3 { min-height:52px; font-size:20px; line-height:1.25; margin:14px 0 13px; }
+.coord-sleeve-primary { display:flex; align-items:flex-end; justify-content:space-between; gap:8px; }
+.coord-sleeve-equity { display:flex; flex-direction:column; gap:6px; margin-bottom:18px; font-size:12px; }
+.coord-sleeve-equity strong { font-size:26px; color:var(--text); font-variant-numeric:tabular-nums; letter-spacing:-.5px; }
+.coord-sleeve-return { display:flex; align-items:center; gap:3px; margin-bottom:21px; padding:7px 9px; border:1px solid currentColor; border-radius:999px; font-size:12px; font-weight:750; white-space:nowrap; }
+.coord-sleeve-pnl { display:flex; justify-content:space-between; gap:8px; margin:0 0 11px; font-size:13px; }
+.coord-sleeve-pnl>span { color:var(--text-2); }
+.coord-sleeve-meter { position:relative; height:5px; margin-top:3px; overflow:hidden; border-radius:9px; background:var(--line); }
+.coord-sleeve-meter::after { position:absolute; inset:0 auto 0 50%; width:2px; content:""; background:var(--muted); opacity:.75; }
+.coord-sleeve-meter i { position:absolute; top:0; bottom:0; border-radius:9px; }
+.coord-sleeve-meter i.positive { left:50%; background:linear-gradient(90deg,#13a977,#28e2a8); }
+.coord-sleeve-meter i.negative { right:50%; background:linear-gradient(270deg,#ff9a57,#ff4d7d); }
+.coord-sleeve-meter-scale { display:flex; justify-content:space-between; margin-top:5px; color:var(--muted); font-size:9px; }
+.coord-sleeve-meter-scale span:nth-child(2) { text-transform:uppercase; letter-spacing:.04em; }
+.coord-sleeve-holdings { display:flex; flex-wrap:wrap; gap:6px; min-height:25px; margin:14px 0 20px; }
+.coord-ticker { display:inline-flex; align-items:center; gap:5px; padding:5px 8px; border:1px solid var(--line); border-radius:999px; background:rgba(255,255,255,.035); color:var(--text-2); font-size:10px; font-weight:700; }
+.coord-ticker i { width:7px; height:7px; border-radius:50%; background:#c8d0d6; box-shadow:0 0 8px rgba(200,208,214,.25); }
+.coord-sleeve-card footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-top:auto; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:11px; }
+.coord-page-grid { padding-top:8px; }
+.coord-research-panel { margin:34px 0 42px; }
+.coord-research-heading { align-items:flex-start; margin:0 0 16px; }
+.coord-research-heading h2 { margin:0; }
+.coord-research-heading p { margin:7px 0 0; max-width:780px; line-height:1.45; }
+.coord-research-heading .badge { flex:none; }
+.coord-research-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:18px; }
+.coord-research-grid .strategy-card { width:100%; }
+@media(max-width:1100px) { .coord-sleeve-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:700px) { .coord-overview-performance { grid-template-columns:1fr; gap:24px; padding:22px; } .coord-overview-balance>strong { font-size:36px; } .coord-overview-curve-heading { flex-wrap:wrap; } }
+@media(max-width:420px) { .coord-sleeve-grid { grid-template-columns:1fr; } }
+@media(max-width:700px) { .coord-research-grid { grid-template-columns:1fr; } .coord-research-heading { flex-direction:column; } }
